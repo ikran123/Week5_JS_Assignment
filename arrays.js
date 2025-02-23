@@ -15,10 +15,15 @@ Expected Output:
 */
 
 // ✍️ Solve it here ✍️
+const inventory = ["Apples","Bread","Milk", "Eggs"]
+console.log(inventory)
 
 
+inventory.push("Oranges","Bananas");
+console.log(inventory)
 
-
+inventory.shift()
+console.log(inventory);
 
 /*
 Task 2: Student Attendance Checker 📚✅
@@ -39,7 +44,20 @@ Output: "Ali is present."
 */
 
 // ✍️ Write your function here ✍️
+const students = ["Aisha", "faarah","Omar","Nasra"]
+console.log(students)
 
+
+   function isPresent(studentsName){
+    if(studentsName == "Aisha"|| studentsName=="Faarah" || studentsName=="Omar"||studentsName== "Nasra") {
+      return "present";
+    }else{
+      return "absent"
+    }
+     
+   }
+console.log(isPresent("Faarah"))
+console.log(isPresent("Hawa"))
 
 
 
@@ -68,10 +86,27 @@ Output: Sorted leaderboard with updated scores
 // ✍️ Write your functions here ✍️
 
 
-
-
-
-
+const topScorers = [
+  { name: "Messi", score: 5 },
+  { name: "Ronaldo", score: 3 },
+  { name: "Neymar", score: 4 }
+];
+function updateScore(topScorers, scoretoAdd){
+const players = topScorers.find(playerName =>p.name ===playerName );
+if (player){
+player.score += scoretoAdd;
+} else {
+  topScorers.push({name: playerName, scoretoAdd});
+}
+}
+function printLeaderboard(){
+  const SortedL =topScorers.sort((a,b)=> b.score - a.score);
+  SortedL.foreach(player => {
+    console.log(`${playerName} : ${player.score}`);
+  });
+}
+console.log("Messi", 2);
+console.log("Ronaldo", 2);
 
 /*
 STRETCH TASK: **The Ultimate Treasure Hunt** 🗺️💎🏴‍☠️

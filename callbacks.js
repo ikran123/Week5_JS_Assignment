@@ -18,6 +18,15 @@ Expected Output:
 
 // ✍️ Solve it here ✍️
 
+function sendMessage(name, cb){
+  return cb(name)
+ }
+ function higherOrder(name){
+   console.log(`Welcome ${name}`)
+ }
+ 
+  sendMessage("Amaal" , higherOrder)
+
 
 
 
@@ -47,6 +56,21 @@ Expected Output:
 */
 
 // ✍️ Solve it here ✍️
+
+function checkTemperature (temperatureValue, cb){
+  return cb(temperatureValue)
+}
+function temperatureChecker(temperatureValue){
+  if(temperatureValue > 30 ){
+    console.log("it is hot")
+  } else if(temperatureValue > 15 && temperatureValue < 30 ){
+    console.log("it is warm")
+  }
+  else if (temperatureValue < 15 ){
+    console.log("it is cold")
+  }
+}
+checkTemperature( 16 , temperatureChecker)
 
 
 

@@ -29,8 +29,21 @@ Expected Output:
 */
 
 // ✍️ Solve it here ✍️
-
-
+const gamerProfile = {
+   username: "Fgamer",
+   level: 7,
+    isOnline:   true, 
+ }
+ function  updateOnlineStatus(username, isOnline){
+   if(isOnline === true){
+     console.log(`${username} is now online`)
+   }
+   else {
+     console.log(`${username} is now offline`)
+   }
+ }
+ 
+ updateOnlineStatus(gamerProfile.username, gamerProfile.isOnline)
 
 /*
 Task 2: Dress Inventory Checker 👗 👗 👗 👗 👗
@@ -63,6 +76,25 @@ Expected Output:
 */
 
 // ✍️ Solve it here ✍️
+
+const dress = {
+   name: "Marimekko",
+   size: 34,
+   inStock: true,
+ }
+ function checkAvailability(dressobJect){
+  if(dress.inStock){
+    console.log(`${dressobJect.name} is available in ${dressobJect.size}.`)
+  }
+   else{
+     console.log(`${name} is out of sctock`)
+   }
+ }
+ 
+ checkAvailability(dress)
+
+
+
 
 
 
@@ -104,3 +136,14 @@ Features:
 */
 
 // ✍️ Solve it here ✍️
+
+const supercar = {
+   model: "Ferrari SF90",
+   price: 500000,
+   features: {
+      color: "Red",
+   };
+   function:  addFeature(supercar, featuresName){
+for( )
+   }
+}
